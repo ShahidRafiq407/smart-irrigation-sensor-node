@@ -17,3 +17,25 @@ flowchart TD
 
 - The node supports multipoint calibration of the moisture probe and saves calibration data across restarts.
 - This sensing node is separate from the KiCad tubewell switching board.
+
+## Pin assignments
+
+| Board | Signal | Pin | Notes |
+| --- | --- | --- | --- |
+| ESP32-S3 DevKitC-1 | Soil moisture ADC input | GPIO4 | Capacitive sensor measurement channel. |
+| ESP32-S3 DevKitC-1 | DS18B20 OneWire bus | GPIO5 | Controller data pin for the temperature sensor. |
+
+## Setup and verification
+
+1. Build the ESP32-S3 firmware and open its USB serial console.
+2. Collect separate dry and wet sensor readings and use the project's serial calibration workflow to record them.
+3. Restart the controller and verify that stored calibration remains in use.
+
+## Configuration notes
+
+- Pin source: src/main.cpp, SHA-256 prefix 1f097e98ad23. This is the sensing node and its calibration firmware.
+
+## Source files
+
+- [source/platformio.ini](source/platformio.ini)
+- [source/src/main.cpp](source/src/main.cpp)
