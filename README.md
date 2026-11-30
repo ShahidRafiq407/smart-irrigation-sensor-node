@@ -18,6 +18,14 @@ flowchart TD
 - The node supports multipoint calibration of the moisture probe and saves calibration data across restarts.
 - This sensing node is separate from the KiCad tubewell switching board.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32-S3 DevKitC-1 | Runs moisture calibration and sensor reads | PlatformIO esp32-s3-devkitc-1 target |
+| Capacitive soil moisture probe | Provides a raw analog moisture indication | Multipoint calibration in firmware |
+| DS18B20 | Provides soil temperature | OneWire interface |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -37,5 +45,11 @@ flowchart TD
 
 ## Source files
 
+- [source/firmware/platformio.ini](source/firmware/platformio.ini)
+- [source/firmware/src/main.cpp](source/firmware/src/main.cpp)
 - [source/platformio.ini](source/platformio.ini)
 - [source/src/main.cpp](source/src/main.cpp)
+
+## Release notes
+
+- This is the ESP32-S3 sensor node firmware and its PlatformIO configuration. The pump controller is a separate project board.
