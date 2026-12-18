@@ -2,7 +2,7 @@
 
 ESP32-S3 firmware for irrigated soil monitoring, using a capacitive moisture probe and a DS18B20 temperature sensor.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Smart Irrigation Sensor Node guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/smart-irrigation-sensor-node/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Smart Irrigation Sensor Node guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/soil-moisture-sensor-node/).
 
 **Stage** · Firmware prototype
 
